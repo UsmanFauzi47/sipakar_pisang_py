@@ -1,0 +1,16 @@
+# cache dan environment
+__pycache__/
+*.pyc
+venv/
+.venv/
+temp/
+
+# cadangan manual (riwayat nanti ada di Git)
+app_backup.py
+app.py.backup-*
+
+# model dan class indices lama, yang aktif v3
+sipakar-model-final.keras
+sipakar-model-v2-finetuned.keras
+sipakar-class-indices.json
+sipakar-class-indices-v2.json
